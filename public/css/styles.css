@@ -258,8 +258,9 @@ img {
   display: flex;
   align-items: center;
   gap: 56px;
-  flex-direction: column-reverse;
+
 }
+
 
 .hero-text {
   flex: 1;
@@ -304,6 +305,12 @@ img {
     .hero__visual img {
         height: 260px;}
     }
+
+@media (max-width: 1024px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
+}
 
 /* Trust strip */
 
