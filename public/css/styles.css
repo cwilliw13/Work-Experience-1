@@ -186,9 +186,8 @@ img {
   transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-.nav-links a:hover {
- hover-effect: color 0.2s ease, transform 0.2s ease;
-  background: var(--orange-dark);
+.nav-links a:not(.btn):hover {
+  color: var(--orange-dark);
 }
 .nav-links a[aria-current='page'] {
   color: var(--orange-dark);
@@ -232,6 +231,10 @@ img {
   border-radius: 999px;
   color: var(--white);
 
+}
+
+.site-header--home .nav-links a:not(.btn):hover {
+  color: var(--orange);
 }
 
 .site-header--home .nav-links li:last-child {
