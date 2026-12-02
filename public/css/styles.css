@@ -166,25 +166,8 @@ img {
   border-radius: 10px;
   background: linear-gradient(135deg, var(--orange) 0%, var(--orange) 50%, var(--ink) 50%, var(--ink) 100%);
 }
-
-.nav-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 8px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-
-}
-
-.nav-links a {
   
-  padding: 8px 12px;
-  border-radius: 999px;
-  color: var(--ink);
-  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
-}
+ 
 
 .nav-links a:not(.btn):hover {
   color: var(--orange-dark);
@@ -217,10 +200,10 @@ img {
 }
 
 .site-header--home .nav-links a {
-  padding: 8px 12px;
+   padding: 8px 12px;
   border-radius: 999px;
   color: var(--white);
-
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .site-header--home .nav-links a:not(.btn):hover {
@@ -274,11 +257,10 @@ img {
   max-width: 600px;
 }
 .hero-image {
-
   width: 100%;
-  object-fit: cover;
-  border-radius: 24px;
   aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
   display: block;
 }
 
