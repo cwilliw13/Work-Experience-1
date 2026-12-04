@@ -1,6 +1,21 @@
 /* Calico Media marketing site */
 
 
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/inter-regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/inter-bold.ttf') format('truetype');
+}
 
 :root {
   --ink: #1f1a17;
